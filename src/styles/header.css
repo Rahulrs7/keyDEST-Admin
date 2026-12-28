@@ -1,0 +1,148 @@
+.admin-header {
+  height: 75px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 30px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-left,
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.header-search {
+  width: 340px;
+  height: 40px;
+  background: #f8fafc;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+  gap: 10px;
+  color: #94a3b8;
+}
+
+.header-search input {
+  flex: 1;
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 12px;
+  color: #1e293b;
+}
+
+.search-shortcut {
+  font-size: 10px;
+  background: #e2e8f0;
+  padding: 4px 6px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.notification-btn {
+  background: transparent;
+  border: none;
+  color: #64748b;
+  position: relative;
+  cursor: pointer;
+}
+
+.notification-dot {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 7px;
+  height: 7px;
+  background: #ef4444;
+  border-radius: 50%;
+}
+
+.header-divider {
+  width: 1px;
+  height: 35px;
+  background: #e5e7eb;
+}
+
+.admin-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.profile-avatar {
+  width: 38px;
+  height: 38px;
+  background: #dbeafe;
+  color: #2563eb;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 700;
+}
+
+.profile-details h4 {
+  font-size: 12px;
+  color: #1e293b;
+}
+
+.profile-details span {
+  font-size: 10px;
+  color: #94a3b8;
+}
+
+.profile-chevron {
+  color: #94a3b8;
+}
+
+.mobile-menu-btn {
+  display: none;
+  background: transparent;
+  border: none;
+  color: #334155;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .admin-header {
+    padding: 0 15px;
+  }
+
+  .mobile-menu-btn {
+    display: block;
+  }
+
+  .header-search {
+    width: auto;
+    max-width: 200px;
+  }
+
+  .search-shortcut,
+  .profile-details,
+  .profile-chevron,
+  .header-divider {
+    display: none;
+  }
+
+  .header-left,
+  .header-right {
+    gap: 12px;
+  }
+}
+
+@media (max-width: 400px) {
+  .header-search {
+    max-width: 145px;
+  }
+}
