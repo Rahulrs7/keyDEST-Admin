@@ -11,7 +11,7 @@ import Dashboard from "./pages/Dashboard";
 import Users from "./pages/Users";
 import TypingTests from "./pages/TypingTests";
 import Paragraphs from "./pages/Paragraphs";
-import Analytics from "./pages/Analytics";
+// import Analytics from "./pages/Analytics";
 import Settings from "./pages/Settings";
 import Subscriptions from "./pages/Subscriptions";
 import Payments from "./pages/Payments";
@@ -43,7 +43,7 @@ return (
   element={<ExamCategories />}
 />
       <Route path="/paragraphs" element={<Paragraphs />} />
-      <Route path="/analytics" element={<Analytics />} />
+      {/* <Route path="/analytics" element={<Analytics />} /> */}
       <Route path="/subscriptions" element={<Subscriptions />} />
       <Route path="/payments" element={<Payments />} />
       <Route path="/settings" element={<Settings />} />
