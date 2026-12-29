@@ -1,8 +1,9 @@
 import { useEffect, useState } from "react";
 import AuthContext from "./authContext.js";
 
-const API_URL =
-  import.meta.env.VITE_API_URL || "http://localhost:5000";
+const API_URL = import.meta.env.PROD
+  ? ""
+  : import.meta.env.VITE_API_URL || "http://localhost:5000";
 
 function AuthProvider({ children }) {
   const [admin, setAdmin] = useState(null);
