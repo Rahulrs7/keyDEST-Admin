@@ -13,6 +13,7 @@ import {
   Tags,
   Crown,
   CreditCard,
+  BadgePercent,
 } from "lucide-react";
 
 import { useAuth } from "../context/useAuth";
@@ -65,6 +66,11 @@ function Sidebar({ isOpen, closeSidebar }) {
           name: "Payments",
           icon: CreditCard,
           path: "/payments",
+        },
+        {
+          name: "Coupons",
+          icon: BadgePercent,
+          path: "/coupons",
         },
         {
           name: "Analytics",

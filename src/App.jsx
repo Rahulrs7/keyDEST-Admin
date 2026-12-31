@@ -16,6 +16,7 @@ import Settings from "./pages/Settings";
 import Subscriptions from "./pages/Subscriptions";
 import Payments from "./pages/Payments";
 import ExamCategories from "./pages/ExamCategories";
+import Coupons from "./pages/Coupons";
 
 function PublicLogin() {
 const { admin, loading } = useAuth();
@@ -46,6 +47,7 @@ return (
       {/* <Route path="/analytics" element={<Analytics />} /> */}
       <Route path="/subscriptions" element={<Subscriptions />} />
       <Route path="/payments" element={<Payments />} />
+          <Route path="/coupons" element={<Coupons />} />
       <Route path="/settings" element={<Settings />} />
       
     </Route>
