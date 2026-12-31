@@ -5,7 +5,7 @@ import {
   Users,
   Keyboard,
   FileText,
-  ChartNoAxesCombined,
+  // ChartNoAxesCombined,
   Settings,
   LogOut,
   X,
@@ -72,11 +72,11 @@ function Sidebar({ isOpen, closeSidebar }) {
           icon: BadgePercent,
           path: "/coupons",
         },
-        {
-          name: "Analytics",
-          icon: ChartNoAxesCombined,
-          path: "/analytics",
-        },
+        // {
+        //   name: "Analytics",
+        //   icon: ChartNoAxesCombined,
+        //   path: "/analytics",
+        // },
       ],
     },
   ];
