@@ -23,7 +23,8 @@ const API_URL = import.meta.env.PROD
 
 const defaultSettings = {
   evaluation: {
-    minimumAccuracy: 90,
+    maximumErrorPercentageUR: 5,
+    maximumErrorPercentageOther: 10,
     minimumNetWpm: 0,
     fullErrorPenalty: 5,
     halfErrorPenalty: 2.5,
@@ -37,7 +38,7 @@ const defaultSettings = {
     allowCopyPaste: false,
   },
   passingCriteria: {
-    requireMinimumAccuracy: true,
+    requireMaximumErrorPercentage: true,
     requireMinimumNetWpm: false,
     requireMaximumErrors: false,
     requireAllConditions: true,
@@ -1133,10 +1134,16 @@ function TypingTests() {
 
                 <div className="test-form-row">
                   <div className="test-form-group">
-                    <label>Minimum Accuracy (%)</label>
+                    <label>Maximum Error Percentage – UR (%)</label>
                     <input type="number" min="0" max="100" step="0.1"
-                      value={formData.settings.evaluation.minimumAccuracy}
-                      onChange={(e) => handleSettingChange("evaluation", "minimumAccuracy", Number(e.target.value))} />
+                      value={formData.settings.evaluation.maximumErrorPercentageUR}
+                      onChange={(e) => handleSettingChange("evaluation", "maximumErrorPercentageUR", Number(e.target.value))} />
+                  </div>
+                  <div className="test-form-group">
+                    <label>Maximum Error Percentage – Other Categories (%)</label>
+                    <input type="number" min="0" max="100" step="0.1"
+                      value={formData.settings.evaluation.maximumErrorPercentageOther}
+                      onChange={(e) => handleSettingChange("evaluation", "maximumErrorPercentageOther", Number(e.target.value))} />
                   </div>
                   <div className="test-form-group">
                     <label>Minimum Net WPM</label>
@@ -1199,7 +1206,7 @@ function TypingTests() {
                 </div>
 
                 {[
-                  ["requireMinimumAccuracy", "Require minimum accuracy"],
+                  ["requireMaximumErrorPercentage", "Require maximum error percentage"],
                   ["requireMinimumNetWpm", "Require minimum Net WPM"],
                   ["requireMaximumErrors", "Require maximum allowed errors"],
                   ["requireAllConditions", "Candidate must meet all enabled conditions"],
